@@ -1,0 +1,90 @@
+{
+  "categories": [
+    {
+      "id": "consonant",
+      "label_en": "Consonants",
+      "label_my": "ဗျည်းများ",
+      "description_en": "33 letters, grouped by where the sound is made. Each carries a short built-in vowel until a sign changes it.",
+      "description_my": "အသံထွက်သည့်နေရာအလိုက် အုပ်စုဖွဲ့ထားသော ဗျည်း ၃၃ လုံး။ သင်္ကေတတစ်ခုခု မထည့်မချင်း တစ်လုံးစီတွင် အတိုသရတစ်ခု ပါဝင်သည်။"
+    },
+    {
+      "id": "vowel",
+      "label_en": "Vowels & tones",
+      "label_my": "သရနှင့် အသံသင်္ကေတများ",
+      "description_en": "Vowel signs and the marks that shape tone, plus seven independent vowels used mainly in Indic loanwords.",
+      "description_my": "သရသင်္ကေတများနှင့် အသံကို ပုံဖော်သော သင်္ကေတများ၊ အိန္ဒိယရင်းမြစ် စကားလုံးများတွင် အဓိကသုံးသော လွတ်လပ်သရ ၇ လုံးတို့ ပါဝင်သည်။"
+    },
+    {
+      "id": "sign",
+      "label_en": "Signs & punctuation",
+      "label_my": "သင်္ကေတနှင့် ပုဒ်ဖြတ်များ",
+      "description_en": "Medial consonants, final markers and punctuation that change how a syllable is read.",
+      "description_my": "စာလုံးဖတ်ပုံကို ပြောင်းလဲစေသော ဗျည်းတွဲသင်္ကေတများ၊ အဆုံးသတ်သင်္ကေတများနှင့် ပုဒ်ဖြတ်သင်္ကေတများ။"
+    },
+    {
+      "id": "numeral",
+      "label_en": "Numerals",
+      "label_my": "ဂဏန်းများ",
+      "description_en": "The ten digits 0–9. Modern Myanmar also uses Arabic numerals 0–9 side by side with these.",
+      "description_my": "ဂဏန်း ၀ မှ ၉ အထိ ဆယ်လုံး။ ယနေ့မြန်မာနိုင်ငံတွင် အာရဗီဂဏန်း ၀–၉ ကိုလည်း ဤဂဏန်းများနှင့် တွဲဖက်သုံးစွဲသည်။"
+    }
+  ],
+  "groups": {
+    "ka": {
+      "label_en": "Velar · ka group",
+      "label_my": "ကဝဂ်"
+    },
+    "ca": {
+      "label_en": "Palatal · sa group",
+      "label_my": "စဝဂ်"
+    },
+    "ta_retro": {
+      "label_en": "Retroflex · ta group",
+      "label_my": "ဋဝဂ်"
+    },
+    "ta_dental": {
+      "label_en": "Dental · ta group",
+      "label_my": "တဝဂ်"
+    },
+    "pa": {
+      "label_en": "Labial · pa group",
+      "label_my": "ပဝဂ်"
+    },
+    "awek_ya": {
+      "label_en": "A-wek · ya ra la wa",
+      "label_my": "အဝဂ် · ယ ရ လ ဝ"
+    },
+    "awek_sa": {
+      "label_en": "A-wek · tha ha la a",
+      "label_my": "အဝဂ် · သ ဟ ဠ အ"
+    },
+    "dependent": {
+      "label_en": "Dependent vowel signs",
+      "label_my": "ဗျည်းနှင့်တွဲသုံး သရသင်္ကေတများ"
+    },
+    "independent": {
+      "label_en": "Independent vowels",
+      "label_my": "လွတ်လပ်သရများ"
+    },
+    "tone": {
+      "label_en": "Tone marks",
+      "label_my": "အသံနိမ့်မြင့် သင်္ကေတများ"
+    },
+    "medial": {
+      "label_en": "Medial signs",
+      "label_my": "ဗျည်းတွဲသင်္ကေတများ"
+    },
+    "final": {
+      "label_en": "Final signs",
+      "label_my": "အဆုံးသတ်သင်္ကေတများ"
+    },
+    "punctuation": {
+      "label_en": "Punctuation",
+      "label_my": "ပုဒ်ဖြတ်သင်္ကေတများ"
+    },
+    "digit": {
+      "label_en": "Digits 0–9",
+      "label_my": "ဂဏန်း ၀–၉"
+    }
+  }
+}

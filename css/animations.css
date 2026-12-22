@@ -1,0 +1,316 @@
+/* ==========================================================================
+   LCEP · motion layer
+   Small, meaningful animations. Everything collapses under reduced motion.
+   ========================================================================== */
+
+@keyframes orbit-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes glyph-pop {
+  0% {
+    opacity: 0.15;
+    filter: blur(5px);
+    transform: translateY(10px) scale(0.84) rotate(-2deg);
+  }
+  60% {
+    opacity: 1;
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0) scale(1) rotate(0);
+  }
+}
+
+@keyframes glyph-flip {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) rotateX(68deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) rotateX(0);
+  }
+}
+
+@keyframes lab-base {
+  from {
+    opacity: 0;
+    transform: translateX(-16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes lab-sign {
+  from {
+    opacity: 0;
+    transform: translateY(-22px) rotate(-5deg) scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0) scale(1);
+  }
+}
+
+@keyframes lab-stamp {
+  0% {
+    opacity: 0;
+    transform: scale(1.18) rotate(-2deg);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(0.98) rotate(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes feedback-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes confetti-fall {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -10vh, 0) rotate(var(--rot, 0deg));
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--drift, 0px), 112vh, 0) rotate(calc(var(--rot, 0deg) + 720deg));
+  }
+}
+
+/* Entry motion for the hero (does not depend on scroll). */
+.hero__copy > * {
+  animation: rise-in 760ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.hero__copy > *:nth-child(1) {
+  animation-delay: 40ms;
+}
+
+.hero__copy > *:nth-child(2) {
+  animation-delay: 110ms;
+}
+
+.hero__copy > *:nth-child(3) {
+  animation-delay: 170ms;
+}
+
+.hero__copy > *:nth-child(4) {
+  animation-delay: 230ms;
+}
+
+.hero__copy > *:nth-child(5) {
+  animation-delay: 285ms;
+}
+
+.hero__copy > *:nth-child(6) {
+  animation-delay: 340ms;
+}
+
+.hero__copy > *:nth-child(7) {
+  animation-delay: 400ms;
+}
+
+.hero__visual {
+  animation: rise-in 900ms 180ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.orbit--outer {
+  animation: orbit-spin 190s linear infinite;
+}
+
+.orbit--middle {
+  animation: orbit-spin 130s linear infinite reverse;
+}
+
+.satellite {
+  animation: float-soft 8s ease-in-out infinite;
+}
+
+.satellite--1 {
+  animation-delay: -1s;
+}
+
+.satellite--2 {
+  animation-delay: -3.2s;
+}
+
+.satellite--3 {
+  animation-delay: -5.4s;
+}
+
+.satellite--4 {
+  animation-delay: -2.2s;
+}
+
+.glyph-disc.is-changing .glyph-disc__glyph {
+  animation: glyph-pop 560ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Scroll-reveal only applies when JavaScript is available. */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 760ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    transform 760ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.js [data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Explorer detail changes */
+.detail-glyph.is-pulsing {
+  animation: glyph-pop 520ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Lab equation choreography */
+.lab-stage.is-building .eq-tile--base {
+  animation: lab-base 430ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.lab-stage.is-building .eq-tile--sign {
+  animation: lab-sign 560ms 170ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.lab-stage.is-building .eq-tile--result {
+  animation: lab-stamp 620ms 360ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* Rakhine sound switch */
+.sound-switch__glyph.is-flipping {
+  animation: glyph-flip 460ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Quiz feedback and confetti */
+.quiz-feedback.is-fresh {
+  animation: feedback-in 260ms ease both;
+}
+
+.confetti {
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.confetti__piece {
+  position: absolute;
+  top: -10vh;
+  left: var(--x, 50vw);
+  width: var(--w, 9px);
+  height: var(--h, 14px);
+  border-radius: var(--radius, 2px);
+  background: var(--c, var(--gold));
+  opacity: 0;
+  animation: confetti-fall var(--dur, 2.8s) cubic-bezier(0.2, 0.7, 0.4, 1) var(--delay, 0s) forwards;
+}
+
+.toast {
+  animation: toast-in 220ms ease both;
+}
+
+.toast.is-updated {
+  animation: none;
+}
+
+/* Respect users who prefer less movement. */
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .hero__copy > *,
+  .hero__visual {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .orbit,
+  .satellite,
+  .glyph-disc,
+  .sound-switch__glyph,
+  .detail-glyph,
+  .quiz-feedback,
+  .toast {
+    animation: none !important;
+  }
+
+  .confetti {
+    display: none !important;
+  }
+}

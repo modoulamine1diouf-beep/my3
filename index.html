@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LCEP · Learn Myanmar Script &amp; Rakhine | မြန်မာအက္ခရာနှင့် ရခိုင်</title>
+  <meta name="description" content="An interactive bilingual guide to Myanmar's script, letters, syllables and numerals, with a closer look at Rakhine. / မြန်မာအက္ခရာ၊ စာလုံးများ၊ သရများနှင့် ဂဏန်းများကို အပြန်အလှန် လေ့လာနိုင်သော နှစ်ဘာသာလမ်းညွှန်။">
+  <meta name="theme-color" content="#f4ecdd">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="img/fonts/Padauk-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="img/fonts/Padauk-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content <span lang="my">· အကြောင်းအရာသို့ ကျော်သွားရန်</span></a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="LCEP — home / ပင်မ">
+        <span class="brand__mark" aria-hidden="true"><span lang="my">မ</span></span>
+        <span class="brand__copy">
+          <span class="brand__name">LCEP</span>
+          <span class="brand__tagline">Myanmar script &amp; Rakhine <span lang="my">· မြန်မာအက္ခရာနှင့် ရခိုင်</span></span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="nav-toggle__label">Menu <span lang="my">· မီနူး</span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation / ပင်မလမ်းညွှန်">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#basics"><span class="nav-link__en">Basics</span><span class="nav-link__my" lang="my">အခြေခံ</span></a></li>
+          <li><a class="nav-link" href="#letters"><span class="nav-link__en">Letters</span><span class="nav-link__my" lang="my">အက္ခရာ</span></a></li>
+          <li><a class="nav-link" href="#build"><span class="nav-link__en">Lab</span><span class="nav-link__my" lang="my">စာလုံးတည်ဆောက်ရန်</span></a></li>
+          <li><a class="nav-link" href="#rakhine"><span class="nav-link__en">Rakhine</span><span class="nav-link__my" lang="my">ရခိုင်</span></a></li>
+          <li><a class="nav-link" href="#practice"><span class="nav-link__en">Practice</span><span class="nav-link__my" lang="my">လေ့ကျင့်ခန်း</span></a></li>
+        </ul>
+        <a class="btn btn--small btn--primary nav-cta" href="#letters">
+          <span class="btn__text"><span class="btn__en">Start learning</span><span class="btn__my" lang="my">စတင်လေ့လာရန်</span></span>
+          <span class="btn__arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <noscript>
+      <div class="container">
+        <p class="noscript">Some interactive parts—the character table, syllable lab and quiz—need JavaScript. The explanatory text and sources remain readable. <span lang="my">အက္ခရာဇယား၊ စာလုံးတည်ဆောက်ခန်းနှင့် လေ့ကျင့်ခန်းတို့အတွက် JavaScript လိုအပ်သည်။ ရှင်းလင်းချက်စာသားနှင့် အရင်းအမြစ်များကိုမူ ဖတ်ရှုနိုင်သည်။</span></p>
+      </div>
+    </noscript>
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow hero__eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span>Myanmar script · Rakhine language</span>
+            <span class="eyebrow__sep" aria-hidden="true">/</span>
+            <span lang="my">မြန်မာအက္ခရာ · ရခိုင်ဘာသာစကား</span>
+          </p>
+          <h1 id="hero-title">Learn Myanmar,<br><em>circle by circle.</em></h1>
+          <p class="hero__my" lang="my">မြန်မာစာကို စက်ဝိုင်းတစ်ခုစီမှ သင်ယူပါ။</p>
+          <p class="hero__lead">From 33 consonants to the vowel signs, tones and tiny marks that build a syllable—explore Myanmar's round script step by step. Then meet Rakhine, a close relative that shares the letters and speaks with its own voice.</p>
+          <p class="hero__lead hero__lead--my" lang="my">ဗျည်း ၃၃ လုံးမှစ၍ စာလုံးတစ်လုံးကို ဖွဲ့စည်းသော သရသင်္ကေတများ၊ အသံနိမ့်မြင့်များနှင့် သင်္ကေတငယ်များအထိ မြန်မာစက်ဝိုင်းအက္ခရာကို အဆင့်ဆင့် လေ့လာပါ။ ထို့နောက် ထိုအက္ခရာများကို မျှဝေအသုံးပြုပြီး ကိုယ်ပိုင်အသံဖြင့် ပြောဆိုသော နီးစပ်သည့် ရခိုင်ဘာသာစကားကိုလည်း လေ့လာပါ။</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#letters">
+              <span class="btn__text"><span class="btn__en">Explore the letters</span><span class="btn__my" lang="my">အက္ခရာများကို လေ့လာပါ</span></span>
+              <span class="btn__arrow" aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn--ghost" href="#rakhine">
+              <span class="btn__text"><span class="btn__en">Meet Rakhine</span><span class="btn__my" lang="my">ရခိုင်ဘာသာကို လေ့လာပါ</span></span>
+              <span class="btn__arrow" aria-hidden="true">↘</span>
+            </a>
+          </div>
+
+          <dl class="hero__stats" aria-label="At a glance / ခြုံငုံကြည့်ရန်">
+            <div class="stat"><dt>33</dt><dd>Consonants <span lang="my">· ဗျည်း</span></dd></div>
+            <div class="stat"><dt>19</dt><dd>Vowel &amp; tone signs <span lang="my">· သရနှင့် အသံ</span></dd></div>
+            <div class="stat"><dt>10</dt><dd>Numerals <span lang="my">· ဂဏန်း</span></dd></div>
+            <div class="stat"><dt>≈1M</dt><dd>Rakhine native speakers (est.) <span lang="my">· ရခိုင်မိခင်ဘာသာပြောသူ (ခန့်မှန်း)</span></dd></div>
+          </dl>
+        </div>
+
+        <div class="hero__visual">
+          <p class="stage-kicker">Letter wheel <span lang="my">· အက္ခရာဘီး</span></p>
+          <div class="glyph-stage">
+            <span class="orbit orbit--outer" aria-hidden="true"></span>
+            <span class="orbit orbit--middle" aria-hidden="true"></span>
+            <span class="orbit orbit--inner" aria-hidden="true"></span>
+
+            <button class="glyph-disc" id="hero-letter" type="button" aria-label="Show another letter / နောက်စာလုံးကို ပြရန်">
+              <span class="glyph-disc__glyph" id="hero-glyph" lang="my">မ</span>
+              <span class="glyph-disc__name" id="hero-letter-name">ma</span>
+              <span class="glyph-disc__hint">tap to change <span lang="my">နှိပ်ပါ</span></span>
+            </button>
+
+            <div class="satellite satellite--1" aria-hidden="true">
+              <span class="satellite__glyph" lang="my">◌ျ</span>
+              <span class="satellite__label">medial <span lang="my">တွဲဖက်</span></span>
+            </div>
+            <div class="satellite satellite--2" aria-hidden="true">
+              <span class="satellite__glyph" lang="my">◌ာ</span>
+              <span class="satellite__label">vowel <span lang="my">သရ</span></span>
+            </div>
+            <div class="satellite satellite--3" aria-hidden="true">
+              <span class="satellite__glyph" lang="my">◌း</span>
+              <span class="satellite__label">tone <span lang="my">အသံ</span></span>
+            </div>
+            <div class="satellite satellite--4" aria-hidden="true">
+              <span class="satellite__glyph" lang="my">◌ံ</span>
+              <span class="satellite__label">final <span lang="my">အဆုံးသတ်</span></span>
+            </div>
+          </div>
+
+          <div class="stage-footer">
+            <p class="stage-hint">Tap the letter to change it. <span lang="my">စာလုံးကို နှိပ်၍ ပြောင်းပါ။</span></p>
+            <button class="control-pill" id="hero-pause" type="button">
+              <span class="control-pill__icon" id="hero-pause-icon" aria-hidden="true">❚❚</span>
+              <span class="control-pill__en" id="hero-pause-en">Pause auto-change</span>
+              <span class="control-pill__my" id="hero-pause-my" lang="my">အလိုအလျောက်ပြောင်းခြင်းကို ရပ်ရန်</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== BASICS ============================== -->
+    <section class="section basics" id="basics" aria-labelledby="basics-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">
+            <span class="eyebrow__num">01</span>
+            <span>The script</span>
+            <span class="eyebrow__sep" aria-hidden="true">/</span>
+            <span lang="my">အက္ခရာ</span>
+          </p>
+          <div class="section-head__grid">
+            <div>
+              <h2 id="basics-title">An abugida,<br><em>built from circles.</em></h2>
+              <p class="section-title-my" lang="my">စက်ဝိုင်းများဖြင့် ဖွဲ့စည်းထားသော အက္ခရာတွဲစနစ်။</p>
+            </div>
+            <div class="section-head__intro">
+              <p>Burmese is written with an abugida: each consonant carries a built-in vowel, and small signs added above, below, before or after it change the vowel and tone. The result is efficient, flexible—and full of circles.</p>
+              <p class="copy-my" lang="my">မြန်မာစာသည် အက္ခရာတွဲစနစ်ဖြင့် ရေးသားသည်။ ဗျည်းတစ်လုံးစီတွင် မူလသရတစ်ခု ပါဝင်ပြီး အပေါ်၊ အောက်၊ ရှေ့၊ နောက်တို့တွင် ထည့်သော သင်္ကေတငယ်များက သရနှင့် အသံနိမ့်မြင့်ကို ပြောင်းလဲစေသည်။ ရိုးရှင်းကျစ်လျစ်ပြီး စက်ဝိုင်းပုံများ ပြည့်နှက်နေသော စနစ်ဖြစ်သည်။</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="principles">
+          <article class="principle" data-reveal style="--reveal-delay: 60ms">
+            <div class="principle__demo" aria-hidden="true">
+              <span class="demo-glyph" lang="my">က</span>
+              <span class="demo-tag"><span>ka̰</span><span lang="my">မူလသရ</span></span>
+            </div>
+            <h3>Each letter starts with “a”.</h3>
+            <p class="card-title-my" lang="my">ဗျည်းတစ်လုံးစီတွင် “အ” သရ ပါရှိသည်။</p>
+            <p>A bare consonant like <span class="inline-glyph" lang="my">က</span> is read /ka̰/. Vowel signs replace or reshape that built-in sound; they do not start from a blank space.</p>
+            <p class="copy-my" lang="my">ဗျည်းသက်သက်ဖြစ်သော “က” ကို /ka̰/ ဟု ဖတ်သည်။ သရသင်္ကေတများသည် ထိုမူလသရကို အစားထိုး သို့မဟုတ် ပြောင်းလဲစေသည်။</p>
+          </article>
+
+          <article class="principle" data-reveal style="--reveal-delay: 140ms">
+            <div class="principle__demo principle__demo--signs" aria-hidden="true">
+              <span class="demo-sign"><b lang="my">◌ိ</b><small>above</small><small lang="my">အပေါ်</small></span>
+              <span class="demo-sign"><b lang="my">◌ု</b><small>below</small><small lang="my">အောက်</small></span>
+              <span class="demo-sign"><b lang="my">◌ေ</b><small>before</small><small lang="my">ရှေ့</small></span>
+              <span class="demo-sign"><b lang="my">◌ာ</b><small>after</small><small lang="my">နောက်</small></span>
+            </div>
+            <h3>Signs have places.</h3>
+            <p class="card-title-my" lang="my">သင်္ကေတများတွင် နေရာများရှိသည်။</p>
+            <p>The same consonant can carry signs above (<span class="inline-glyph" lang="my">ိ</span>), below (<span class="inline-glyph" lang="my">ု</span>), before (<span class="inline-glyph" lang="my">ေ</span>) or after (<span class="inline-glyph" lang="my">ာ</span>). Their order and placement matter.</p>
+            <p class="copy-my" lang="my">“က” ဗျည်းတစ်လုံးတည်းတွင် အပေါ် (ိ)၊ အောက် (ု)၊ ရှေ့ (ေ) သို့မဟုတ် နောက် (ာ) တွင် သင်္ကေတများ တွဲနိုင်သည်။ ၎င်းတို့၏ နေရာနှင့် အစီအစဉ်သည် အရေးကြီးသည်။</p>
+          </article>
+
+          <article class="principle" data-reveal style="--reveal-delay: 220ms">
+            <div class="principle__demo principle__demo--tones" aria-hidden="true">
+              <span class="tone-unit"><b lang="my">က</b><small>creaky</small><small lang="my">အောက်မြစ်</small></span>
+              <span class="tone-unit"><b lang="my">ကာ</b><small>low</small><small lang="my">နိမ့်</small></span>
+              <span class="tone-unit"><b lang="my">ကား</b><small>high</small><small lang="my">မြင့်</small></span>
+            </div>
+            <h3>Tone changes the word.</h3>
+            <p class="card-title-my" lang="my">အသံနိမ့်မြင့်က စာလုံးကို ပြောင်းလဲစေသည်။</p>
+            <p>Burmese has three main tones: creaky, low and high. Vowel signs often carry a tone as well, so a new sign can change both sound and meaning.</p>
+            <p class="copy-my" lang="my">မြန်မာစာတွင် အဓိက အသံ ၃ မျိုးရှိသည် — အောက်မြစ်သံ၊ နိမ့်သံနှင့် မြင့်သံ။ သရသင်္ကေတများတွင် အသံကိုပါ ဆောင်ရွက်လေ့ရှိသောကြောင့် သင်္ကေတအသစ်တစ်ခုက အသံနှင့် အဓိပ္ပာယ်ကို ပြောင်းလဲနိုင်သည်။</p>
+          </article>
+        </div>
+
+        <aside class="heritage" data-reveal>
+          <div class="heritage__stamp" aria-hidden="true"><span lang="my">မ</span></div>
+          <div class="heritage__copy">
+            <p class="mini-label">Heritage <span lang="my">· အမွေအနှစ်</span></p>
+            <h3>From palm leaf to screen.</h3>
+            <p class="heritage__title-my" lang="my">ထန်းရွက်မှ ဖန်သားပြင်သို့။</p>
+            <p>The script descends from the Mon–Burmese tradition and is used today for Burmese, Rakhine, Pali and Sanskrit. Its round, looping shapes are linked to writing on palm leaves, where long straight lines could split the surface.</p>
+            <p class="copy-my" lang="my">ဤအက္ခရာသည် မွန်–မြန်မာ အက္ခရာအစဉ်အလာမှ ဆင်းသက်ပြီး ယနေ့တွင် မြန်မာဘာသာ၊ ရခိုင်ဘာသာ၊ ပါဠိနှင့် သက္ကတဘာသာတို့အတွက် အသုံးပြုသည်။ စက်ဝိုင်းပုံများနှင့် ကွေးညွှတ်သော ပုံသဏ္ဍာန်များသည် ထန်းရွက်ပေါ်တွင် ရေးသားရာမှ ဆင်းသက်လာသည်ဟု ယူဆကြသည်။ ဖြောင့်သော မျဉ်းရှည်များက ထန်းရွက်မျက်နှာပြင်ကို အစုတ်ပြဲစေနိုင်သောကြောင့် ဖြစ်သည်။</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== EXPLORER ============================== -->
+    <section class="section explorer" id="letters" aria-labelledby="letters-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">
+            <span class="eyebrow__num">02</span>
+            <span>Characters</span>
+            <span class="eyebrow__sep" aria-hidden="true">/</span>
+            <span lang="my">အက္ခရာများ</span>
+          </p>
+          <div class="section-head__grid">
+            <div>
+              <h2 id="letters-title">Every sign,<br><em>one table.</em></h2>
+              <p class="section-title-my" lang="my">သင်္ကေတတိုင်း တစ်နေရာတည်းတွင်။</p>
+            </div>
+            <div class="section-head__intro">
+              <p>A letter, vowel sign or numeral is more than a shape: each has a name, a sound and a job. Switch sets with the tabs, search by sound or name, and tap any row for a closer look.</p>
+              <p class="copy-my" lang="my">အက္ခရာ၊ သရသင်္ကေတ သို့မဟုတ် ဂဏန်းတစ်ခုသည် ပုံသဏ္ဍာန်တစ်ခုတည်း မဟုတ်ပါ။ တစ်ခုစီတွင် အမည်၊ အသံနှင့် အလုပ်တစ်ခုစီ ရှိသည်။ တက်ဘ်များဖြင့် အမျိုးအစားပြောင်းပါ၊ အသံ သို့မဟုတ် အမည်ဖြင့် ရှာပါ၊ အတန်းတစ်ခုကို နှိပ်၍ အသေးစိတ်ကြည့်ပါ။</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="callout explorer-note" data-reveal>
+          <p class="callout__title">Letters are sound signs, not picture-words. <span lang="my">· အက္ခရာများသည် အသံသင်္ကေတများဖြစ်ပြီး ရုပ်ပုံစကားလုံးများ မဟုတ်ပါ။</span></p>
+          <p>The traditional names—“big ka”, “small nga” and so on—are memory aids for telling similar shapes apart, not definitions. The tables show each sign’s sound, name and job.</p>
+          <p class="copy-my" lang="my">“ကကြီး”၊ “နငယ်” ကဲ့သို့ ရိုးရာအမည်များသည် ပုံသဏ္ဍာန်တူ သင်္ကေတများကို ခွဲခြားရန် မှတ်မိလွယ်စေသော အမည်များသာဖြစ်ပြီး အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ မဟုတ်ပါ။ ဇယားများတွင် သင်္ကေတတစ်ခုစီ၏ အသံ၊ အမည်နှင့် အလုပ်ကို ဖော်ပြထားသည်။</p>
+        </div>
+
+        <div class="explorer-shell">
+          <div class="explorer-tabs" id="explorer-tabs" role="tablist" aria-label="Character types / အက္ခရာအမျိုးအစားများ"></div>
+
+          <div class="explorer-panel" id="explorer-panel" role="tabpanel" aria-labelledby="explorer-tab-consonant" tabindex="0">
+            <div class="explorer-toolbar">
+              <label class="search-field" for="explorer-search">
+                <svg class="search-field__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+                <span class="sr-only">Search characters / စာလုံးများကို ရှာပါ</span>
+                <input id="explorer-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search / ရှာပါ…" aria-controls="glyph-tbody">
+              </label>
+              <label class="group-filter" id="explorer-group-wrap" for="explorer-group">
+                <span class="sr-only">Filter by group / အုပ်စုအလိုက် စစ်ထုတ်ပါ</span>
+                <select id="explorer-group" aria-label="Filter by group / အုပ်စုအလိုက် စစ်ထုတ်ပါ"></select>
+              </label>
+              <p class="result-count" id="explorer-count" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="explorer-grid">
+              <div class="explorer-table-wrap" id="explorer-table-wrap">
+                <table class="glyph-table" id="glyph-table" aria-describedby="explorer-caption">
+                  <caption class="sr-only" id="explorer-caption">Character table / အက္ခရာဇယား</caption>
+                  <thead id="glyph-thead"></thead>
+                  <tbody id="glyph-tbody"></tbody>
+                </table>
+                <p class="explorer-mobile-hint">Tap any row for details. <span lang="my">အသေးစိတ်အတွက် အတန်းကို နှိပ်ပါ။</span></p>
+              </div>
+
+              <aside class="detail-card" id="entry-detail" aria-label="Selected character / ရွေးထားသော အက္ခရာ">
+                <div class="detail-placeholder">
+                  <p>Loading character details…</p>
+                  <p lang="my">အသေးစိတ်အချက်အလက်များကို ဖွင့်နေသည်…</p>
+                </div>
+              </aside>
+            </div>
+
+            <p class="sr-only" id="explorer-status" aria-live="polite"></p>
+          </div>
+
+          <noscript>
+            <div class="noscript noscript--inline">
+              <p>This interactive table needs JavaScript. <span lang="my">ဤအပြန်အလှန်ဇယားအတွက် JavaScript လိုအပ်သည်။</span></p>
+            </div>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SYLLABLE LAB ============================== -->
+    <section class="section lab" id="build" aria-labelledby="build-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">
+            <span class="eyebrow__num">03</span>
+            <span>Syllable lab</span>
+            <span class="eyebrow__sep" aria-hidden="true">/</span>
+            <span lang="my">စာလုံးတည်ဆောက်ခန်း</span>
+          </p>
+          <div class="section-head__grid">
+            <div>
+              <h2 id="build-title">Build a syllable,<br><em>piece by piece.</em></h2>
+              <p class="section-title-my" lang="my">စာလုံးတစ်လုံးကို အစိတ်အပိုင်းတစ်ခုချင်း တည်ဆောက်ပါ။</p>
+            </div>
+            <div class="section-head__intro">
+              <p>Choose a consonant, then a vowel-and-tone pattern. Watch the pieces combine and read the sound. Signs can sit above, below, before or after the letter—so one consonant can become many syllables.</p>
+              <p class="copy-my" lang="my">ဗျည်းတစ်လုံးကို ရွေးပါ။ ထို့နောက် သရနှင့် အသံပုံစံတစ်ခုကို ရွေးပါ။ အစိတ်အပိုင်းများ ပေါင်းစပ်သွားပုံကို ကြည့်ပြီး အသံကို ဖတ်ပါ။ သင်္ကေတများသည် အက္ခရာ၏ အပေါ်၊ အောက်၊ ရှေ့၊ နောက်တွင် နေရာယူနိုင်သောကြောင့် ဗျည်းတစ်လုံးတည်းမှ စာလုံးအများအပြား ဖြစ်လာနိုင်သည်။</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="lab-card" data-reveal>
+          <div class="lab-stage" id="lab-stage">
+            <div class="lab-stage__head">
+              <p class="mini-label">The equation <span lang="my">· ညီမျှခြင်း</span></p>
+              <button class="link-button link-button--light" id="lab-replay" type="button">
+                <span aria-hidden="true">↻</span>
+                <span>Replay <span lang="my">· ထပ်ကြည့်</span></span>
+              </button>
+            </div>
+
+            <div class="equation" id="lab-equation">
+              <div class="eq-tile eq-tile--base" data-tile="base">
+                <span class="eq-tile__glyph" id="lab-base-glyph" lang="my">က</span>
+                <span class="eq-tile__label"><span>base</span><span lang="my">ဗျည်း</span></span>
+              </div>
+              <span class="eq-operator" aria-hidden="true">+</span>
+              <div class="eq-tile eq-tile--sign" data-tile="sign">
+                <span class="eq-tile__glyph eq-tile__glyph--sign" id="lab-sign-glyph" lang="my">◌ာ◌း</span>
+                <span class="eq-tile__label" id="lab-sign-label"><span>aa + high</span><span lang="my">အာ + မြင့်</span></span>
+              </div>
+              <span class="eq-operator" aria-hidden="true">=</span>
+              <div class="eq-tile eq-tile--result" data-tile="result">
+                <span class="eq-tile__glyph" id="lab-result-glyph" lang="my">ကား</span>
+                <span class="eq-tile__reading" id="lab-reading" aria-live="polite"><span class="eq-tile__roman">ká</span> <span class="eq-tile__ipa">/ká/</span></span>
+              </div>
+            </div>
+
+            <p class="equation-note"><span class="dotted-sample" aria-hidden="true" lang="my">◌</span> The dotted circle shows where the consonant sits. <span lang="my">အစက်ဝိုင်းသည် ဗျည်းထည့်ရမည့် နေရာကို ပြသည်။</span></p>
+            <p class="lab-stage__foot">Tone is part of the syllable. <span lang="my">အသံနိမ့်မြင့်သည် စာလုံး၏ အစိတ်အပိုင်းဖြစ်သည်။</span></p>
+          </div>
+
+          <div class="lab-controls">
+            <div class="lab-picker">
+              <h3 class="picker-title"><span class="picker-num">1</span><span>Choose a consonant</span><span class="picker-title__my" lang="my">ဗျည်းရွေးပါ</span></h3>
+              <div class="chip-grid chip-grid--bases" id="lab-bases" role="group" aria-label="Choose a consonant / ဗျည်းရွေးပါ"></div>
+            </div>
+            <div class="lab-picker">
+              <h3 class="picker-title"><span class="picker-num">2</span><span>Choose a vowel &amp; tone</span><span class="picker-title__my" lang="my">သရနှင့် အသံရွေးပါ</span></h3>
+              <div class="chip-grid chip-grid--patterns" id="lab-patterns" role="group" aria-label="Choose a vowel and tone pattern / သရနှင့် အသံပုံစံ ရွေးပါ"></div>
+            </div>
+            <div class="lab-actions">
+              <button class="btn btn--small btn--primary" id="lab-surprise" type="button">
+                <span class="btn__text"><span class="btn__en">Surprise me</span><span class="btn__my" lang="my">ကျပန်းရွေးရန်</span></span>
+                <span class="btn__arrow" aria-hidden="true">✦</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <p class="lab-footnote">Some combinations are sound shapes rather than dictionary words. The lab is for seeing how the script works, not for learning vocabulary. <span lang="my">အချို့ပေါင်းစပ်မှုများသည် အဘိဓာန်စကားလုံးများမဟုတ်ဘဲ အသံပုံစံများသာဖြစ်သည်။ ဤခန်းသည် စာလုံးပေါင်းစပ်ပုံကို ကြည့်ရန်သာဖြစ်ပြီး ဝေါဟာရသင်ယူရန်အတွက် မဟုတ်ပါ။</span></p>
+      </div>
+    </section>
+
+    <!-- ============================== RAKHINE ============================== -->
+    <section class="section rakhine theme-night" id="rakhine" aria-labelledby="rakhine-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">
+            <span class="eyebrow__num">04</span>
+            <span>Rakhine &amp; Burmese</span>
+            <span class="eyebrow__sep" aria-hidden="true">/</span>
+            <span lang="my">ရခိုင်နှင့် မြန်မာ</span>
+          </p>
+          <div class="section-head__grid">
+            <div>
+              <h2 id="rakhine-title">Close relatives,<br><em>distinct voices.</em></h2>
+              <p class="section-title-my" lang="my">နီးစပ်သော ဆွေမျိုးများ၊ ကွဲပြားသော အသံများ။</p>
+            </div>
+            <div class="section-head__intro">
+              <p>Rakhine—also known in English as Arakanese—is spoken mainly in Rakhine State and by communities in Bangladesh and India. It shares most of its vocabulary and the same Burmese script with standard Burmese, yet its sounds, words and literary tradition have their own life.</p>
+              <p class="copy-my" lang="my">ရခိုင်ဘာသာစကားကို အင်္ဂလိပ်လို “Arakanese” ဟုလည်း ခေါ်ကြပြီး ရခိုင်ပြည်နယ်နှင့် ဘင်္ဂလားဒေ့ရှ်၊ အိန္ဒိယနိုင်ငံရှိ ရခိုင်လူမျိုးအသိုင်းအဝိုင်းများတွင် အဓိကပြောဆိုကြသည်။ စံမြန်မာဘာသာစကားနှင့် ဝေါဟာရအများစုနှင့် မြန်မာအက္ခရာကို မျှဝေသုံးစွဲသော်လည်း အသံ၊ စကားလုံးများနှင့် စာပေအစဉ်အလာတွင် ကိုယ်ပိုင်လက္ခဏာရှိသည်။</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="rakhine__grid">
+          <section class="sound-switch paper-card" id="sound-switch" aria-labelledby="sound-switch-title">
+            <div class="sound-switch__head">
+              <p class="mini-label">Sound switch <span lang="my">· အသံပြောင်းလဲမှု</span></p>
+              <h3 id="sound-switch-title">Same spelling, different reading.</h3>
+              <p class="sound-switch__title-my" lang="my">စာလုံးပေါင်းတူ၊ အသံကွဲ။</p>
+              <p class="sound-switch__help">Choose a word, then switch between the two readings. <span lang="my">စကားလုံးတစ်ခုကို ရွေးပြီး အသံဖတ်ပုံနှစ်မျိုးကို နှိုင်းယှဉ်ပါ။</span></p>
+            </div>
+
+            <div class="sound-switch__glyph-wrap" aria-live="polite">
+              <span class="sound-switch__glyph" id="sw-glyph" lang="my">ပြာ</span>
+              <span class="sound-switch__meaning" id="sw-meaning">blue <span lang="my">· အပြာ</span></span>
+            </div>
+
+            <div class="word-chips" id="sw-words" role="group" aria-label="Choose a word / စကားလုံးရွေးပါ"></div>
+
+            <fieldset class="voice-switch">
+              <legend class="sr-only">Choose a pronunciation / အသံဖတ်ပုံ ရွေးပါ</legend>
+              <label class="voice-option">
+                <input type="radio" name="rakhine-voice" value="standard">
+                <span class="voice-option__face">Standard Burmese <span lang="my">· စံမြန်မာ</span></span>
+              </label>
+              <label class="voice-option">
+                <input type="radio" name="rakhine-voice" value="rakhine" checked>
+                <span class="voice-option__face">Rakhine <span lang="my">· ရခိုင်</span></span>
+              </label>
+            </fieldset>
+
+            <div class="readings" id="sw-readings">
+              <div class="reading-panel" data-voice="standard">
+                <span class="reading-panel__voice">Standard <span lang="my">· စံမြန်မာ</span></span>
+                <span class="reading-panel__roman" id="sw-standard-roman">pya</span>
+                <span class="reading-panel__ipa" id="sw-standard-ipa">/pjà/</span>
+              </div>
+              <div class="reading-panel is-active" data-voice="rakhine">
+                <span class="reading-panel__voice">Rakhine <span lang="my">· ရခိုင်</span></span>
+                <span class="reading-panel__roman" id="sw-rakhine-roman">pra</span>
+                <span class="reading-panel__ipa" id="sw-rakhine-ipa">/pɹà/</span>
+              </div>
+            </div>
+
+            <p class="sound-switch__note" id="sw-note"><span>The medial ◌ြ is /j/ in standard Burmese and /r/ in Rakhine.</span><span lang="my">“◌ြ” ကို စံမြန်မာစကားတွင် /j/ နှင့် ရခိုင်စကားတွင် /r/ ဟု ဖတ်သည်။</span></p>
+            <p class="source-credit">Readings are adapted from the sources listed below. <span lang="my">ဖတ်ပုံများကို အောက်ဖော်ပြပါ အရင်းအမြစ်များမှ ကောက်နုတ်ထားသည်။</span></p>
+          </section>
+
+          <div class="rakhine__story">
+            <p class="mini-label">Three things to listen for <span lang="my">· နားထောင်ကြည့်ရမည့် အချက် ၃ ချက်</span></p>
+            <div class="listen-list">
+              <article class="listen-item">
+                <span class="listen-num" aria-hidden="true">01</span>
+                <div>
+                  <h3>An r that stays</h3>
+                  <p class="listen-item__my" lang="my">ကျန်ရှိနေသော “ရ” သံ</p>
+                  <p>In standard Burmese, <span class="inline-glyph" lang="my">ရ</span> is usually pronounced y (/j/). Rakhine commonly keeps an r-like /ɹ/ sound, including in the medial <span class="inline-glyph" lang="my">ြ</span>.</p>
+                  <p class="copy-my" lang="my">စံမြန်မာစကားတွင် “ရ” ကို များသောအားဖြင့် “ယ” (/j/) ဟု ဖတ်သည်။ ရခိုင်စကားတွင် “ရ” နှင့် “ြ” တို့ကို “ရ” နှင့်ဆင်သော /ɹ/ အသံဖြင့် မကြာခဏ ထိန်းသိမ်းထားသည်။</p>
+                </div>
+              </article>
+              <article class="listen-item">
+                <span class="listen-num" aria-hidden="true">02</span>
+                <div>
+                  <h3>Rhymes shift</h3>
+                  <p class="listen-item__my" lang="my">အသံတွဲများ ပြောင်းလဲသည်။</p>
+                  <p>Vowels can move: a standard /e/ may be /i/ in Rakhine, and some closed syllables have different rhymes. The sound switch above shows a few examples.</p>
+                  <p class="copy-my" lang="my">သရများ ပြောင်းလဲနိုင်သည်။ စံမြန်မာစကား၏ /e/ သည် ရခိုင်စကားတွင် /i/ ဖြစ်နိုင်ပြီး အပိတ်စာလုံးအချို့၏ အသံတွဲများလည်း ကွဲပြားသည်။ အထက်ပါ အသံပြောင်းလဲမှုတွင် နမူနာအချို့ကို ကြည့်နိုင်သည်။</p>
+                </div>
+              </article>
+              <article class="listen-item">
+                <span class="listen-num" aria-hidden="true">03</span>
+                <div>
+                  <h3>Different words, same script</h3>
+                  <p class="listen-item__my" lang="my">စကားလုံးကွဲ၊ အက္ခရာတူ</p>
+                  <p>Everyday vocabulary and particles differ—like <span class="inline-glyph" lang="my">သွား</span> (go) versus <span class="inline-glyph" lang="my">လား</span>—but both varieties are written with the Burmese script.</p>
+                  <p class="copy-my" lang="my">နေ့စဉ်သုံး ဝေါဟာရနှင့် စကားလုံးအဆက်များ ကွဲပြားသည်။ ဥပမာ “သွား” နှင့် “လား” တို့ဖြစ်သည်။ သို့သော် နှစ်မျိုးလုံးကို မြန်မာအက္ခရာဖြင့် ရေးသားသည်။</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="rakhine__grid rakhine__grid--lower">
+          <section class="family-card" aria-labelledby="family-title">
+            <p class="mini-label">Language file <span lang="my">· ဘာသာစကားမှတ်တမ်း</span></p>
+            <h3 id="family-title">A simplified family tree</h3>
+            <p class="family-card__my" lang="my">ရိုးရှင်းသော ဘာသာစကားမျိုးနွယ်ပင်</p>
+
+            <ol class="family-chain" aria-label="Language family / ဘာသာစကားမျိုးနွယ်စု">
+              <li><span>Sino-Tibetan</span><span lang="my">တရုတ်–တိဗက်</span></li>
+              <li><span>Tibeto-Burman</span><span lang="my">တိဗက်–မြန်မာ</span></li>
+              <li><span>Lolo-Burmese</span><span lang="my">လိုလို–မြန်မာ</span></li>
+              <li><span>Burmish</span><span lang="my">မြန်မာအုပ်စု</span></li>
+            </ol>
+
+            <div class="family-branch" aria-label="Related varieties / နီးစပ်သော မျိုးကွဲများ">
+              <article class="family-node">
+                <p class="family-node__code">mya</p>
+                <h4>Standard Burmese</h4>
+                <p lang="my">စံမြန်မာ</p>
+              </article>
+              <article class="family-node">
+                <p class="family-node__code">rki</p>
+                <h4>Rakhine</h4>
+                <p lang="my">ရခိုင်</p>
+              </article>
+              <article class="family-node">
+                <p class="family-node__code">rmz</p>
+                <h4>Marma</h4>
+                <p lang="my">မရမာ</p>
+              </article>
+            </div>
+            <p class="family-note">A simplified view. Marma is treated as a Rakhine variety in some sources and as a separate language in others; classification varies. <span lang="my">ရိုးရှင်းသောမြင်ကွင်းဖြစ်သည်။ “မရမာ” ကို အချို့အရင်းအမြစ်များက ရခိုင်စကား၏ မျိုးကွဲအဖြစ်၊ အချို့က သီးခြားဘာသာစကားအဖြစ် သတ်မှတ်ကြသည်။ ခွဲခြားပုံ ကွဲပြားနိုင်သည်။</span></p>
+
+            <dl class="fact-list">
+              <div class="fact-row">
+                <dt>Also known as <span lang="my">· အခြားအမည်</span></dt>
+                <dd>Arakanese (English) <span lang="my">အင်္ဂလိပ်အမည်</span></dd>
+              </div>
+              <div class="fact-row">
+                <dt>Where <span lang="my">· ပြောဆိုရာ</span></dt>
+                <dd>Rakhine State, Myanmar; communities in Bangladesh and India <span lang="my">ရခိုင်ပြည်နယ်၊ မြန်မာနိုင်ငံ၊ ဘင်္ဂလားဒေ့ရှ်နှင့် အိန္ဒိယရှိ အသိုင်းအဝိုင်းများ</span></dd>
+              </div>
+              <div class="fact-row">
+                <dt>Script <span lang="my">· အက္ခရာ</span></dt>
+                <dd>Burmese script (shared) <span lang="my">မြန်မာအက္ခရာ (မျှဝေ)</span></dd>
+              </div>
+              <div class="fact-row">
+                <dt>Native speakers <span lang="my">· မိခင်ဘာသာပြောသူ</span></dt>
+                <dd>About 1 million (2011–2013 estimate) <span lang="my">ခန့်မှန်း ၁ သန်း (၂၀၁၁–၂၀၁၃)</span></dd>
+              </div>
+              <div class="fact-row">
+                <dt>Second-language speakers <span lang="my">· ဒုတိယဘာသာစကား</span></dt>
+                <dd>About 1 million in Myanmar (2013 estimate) <span lang="my">မြန်မာနိုင်ငံတွင် ခန့်မှန်း ၁ သန်း (၂၀၁၃)</span></dd>
+              </div>
+            </dl>
+          </section>
+
+          <aside class="identity-card paper-card" aria-labelledby="identity-title">
+            <p class="mini-label">A careful question <span lang="my">· သတိပြုဖွယ်မေးခွန်း</span></p>
+            <h3 id="identity-title">Language or dialect?</h3>
+            <p class="identity-card__my" lang="my">ဘာသာစကား သို့မဟုတ် ဒေသိယစကား။</p>
+            <p>Some linguists describe Rakhine as a dialect of Burmese; others treat it as a separate language. The choice reflects both linguistic evidence and identity. This project presents it as a closely related language with its own literary and cultural tradition, while noting that the debate exists.</p>
+            <p class="copy-my" lang="my">ဘာသာဗေဒပညာရှင်အချို့က ရခိုင်စကားကို မြန်မာဘာသာစကား၏ ဒေသိယစကားအဖြစ် သတ်မှတ်ကြပြီး အချို့က သီးခြားဘာသာစကားအဖြစ် သတ်မှတ်ကြသည်။ ဤရွေးချယ်မှုသည် ဘာသာဗေဒအချက်အလက်များနှင့် လူမှုဝိသေသလက္ခဏာတို့ကို ထင်ဟပ်စေသည်။ ဤပရောဂျက်တွင် ရခိုင်ဘာသာစကားကို ကိုယ်ပိုင်စာပေနှင့် ယဉ်ကျေးမှုအစဉ်အလာရှိသော နီးစပ်သည့် ဘာသာစကားအဖြစ် တင်ပြထားပြီး ယင်းအငြင်းပွားမှုကိုလည်း ဖော်ပြထားသည်။</p>
+            <p class="identity-card__balance">Rakhine preserves some older distinctions, but standard Burmese also keeps features that Rakhine has lost. Neither variety is simply “older” or “purer”. <span lang="my">ရခိုင်စကားတွင် ရှေးဟောင်းအသံကွဲများ အချို့ ကျန်ရှိနေသော်လည်း စံမြန်မာစကားတွင်လည်း ရခိုင်စကားတွင် ပျောက်ကွယ်သွားသော လက္ခဏာအချို့ ရှိသည်။ မည်သည်ကို “ရှေးဟောင်း” သို့မဟုတ် “ပိုစစ်” ဟု တစ်ဖက်သတ် မသတ်မှတ်သင့်ပါ။</span></p>
+            <p class="source-credit">This project uses “Rakhine” and “Standard Burmese” for clarity, without ranking one above the other. <span lang="my">ဤပရောဂျက်တွင် ရှင်းလင်းစေရန် “ရခိုင်” နှင့် “စံမြန်မာ” ဟူသော အသုံးအနှုန်းများကို အသုံးပြုထားပြီး တစ်ခုကို အခြားတစ်ခုထက် မြင့်မြတ်သည်ဟု မဆိုလိုပါ။</span></p>
+          </aside>
+        </div>
+
+        <section class="lexical-block paper-card" aria-labelledby="lexical-title">
+          <div class="lexical-head">
+            <div>
+              <p class="mini-label">Vocabulary <span lang="my">· ဝေါဟာရ</span></p>
+              <h3 id="lexical-title">Same idea, different word.</h3>
+              <p class="lexical-title-my" lang="my">အယူအဆတူ၊ စကားလုံးကွဲ။</p>
+            </div>
+            <p>Shared vocabulary is common, but everyday words can differ. <span lang="my">ဝေါဟာရအများစုကို မျှဝေသုံးစွဲကြသော်လည်း နေ့စဉ်သုံးစကားလုံးများ ကွဲပြားနိုင်သည်။</span></p>
+          </div>
+          <div class="table-scroll">
+            <table class="lexical-table" id="lexical-table">
+              <caption class="sr-only">Lexical differences between standard Burmese and Rakhine / စံမြန်မာနှင့် ရခိုင်စကားလုံးကွဲပြားမှုများ</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Meaning <span lang="my">· အဓိပ္ပာယ်</span></th>
+                  <th scope="col">Standard Burmese <span lang="my">· စံမြန်မာ</span></th>
+                  <th scope="col">Rakhine <span lang="my">· ရခိုင်</span></th>
+                  <th scope="col">Note <span lang="my">· မှတ်ချက်</span></th>
+                </tr>
+              </thead>
+              <tbody id="lexical-tbody"></tbody>
+            </table>
+          </div>
+          <p class="source-note">Examples adapted from the Wikipedia overview of the Rakhine language and the sources it cites (Okell 1995; Houghton 1897; BBC Burmese 2011). <span lang="my">ဥပမာများကို ရခိုင်ဘာသာစကားဆိုင်ရာ Wikipedia အကျဉ်းချုပ်နှင့် ၎င်းက ကိုးကားထားသော အရင်းအမြစ်များ (Okell 1995; Houghton 1897; BBC Burmese 2011) မှ ကောက်နုတ်ထားသည်။</span></p>
+        </section>
+      </div>
+    </section>
+
+    <!-- ============================== PRACTICE ============================== -->
+    <section class="section practice" id="practice" aria-labelledby="practice-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">
+            <span class="eyebrow__num">05</span>
+            <span>Practice</span>
+            <span class="eyebrow__sep" aria-hidden="true">/</span>
+            <span lang="my">လေ့ကျင့်ခန်း</span>
+          </p>
+          <div class="section-head__grid">
+            <div>
+              <h2 id="practice-title">Five small questions,<br><em>no pressure.</em></h2>
+              <p class="section-title-my" lang="my">ဖိအားမရှိသော မေးခွန်းငယ် ငါးခု။</p>
+            </div>
+            <div class="section-head__intro">
+              <p>A short quiz drawn from the tables above, with a fresh mix each round. No timer—just letters, signs and a little Rakhine.</p>
+              <p class="copy-my" lang="my">အထက်ပါဇယားများမှ ကောက်နှုတ်ထားသော မေးခွန်းတိုတစ်သုတ်ဖြစ်ပြီး ကစားတိုင်း မေးခွန်းအသစ်များ ရောနှောပါဝင်သည်။ အချိန်ကန့်သတ်မှုမရှိဘဲ အက္ခရာ၊ သင်္ကေတနှင့် ရခိုင်အကြောင်း အနည်းငယ်သာ လေ့ကျင့်ပါ။</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="quiz-card" id="quiz" data-reveal>
+          <div class="quiz-top">
+            <div class="quiz-meta">
+              <p class="mini-label" id="quiz-progress-label">Question 1 of 5 <span lang="my">· မေးခွန်း ၁ / ၅</span></p>
+              <p class="quiz-group" id="quiz-group-label">Consonants <span lang="my">· ဗျည်းများ</span></p>
+            </div>
+            <p class="quiz-score"><span class="quiz-score__label">Score <span lang="my">· အမှတ်</span></span> <strong id="quiz-score">0</strong></p>
+          </div>
+          <div class="quiz-progress" id="quiz-progress" role="progressbar" aria-label="Quiz progress / လေ့ကျင့်ခန်းတိုးတက်မှု" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+            <span id="quiz-progress-bar"></span>
+          </div>
+          <div class="quiz-body" id="quiz-body">
+            <noscript>
+              <div class="noscript noscript--inline">
+                <p>The quiz needs JavaScript. <span lang="my">ဤလေ့ကျင့်ခန်းအတွက် JavaScript လိုအပ်သည်။</span></p>
+              </div>
+            </noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SOURCES ============================== -->
+    <section class="section sources" id="sources" aria-labelledby="sources-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">
+            <span class="eyebrow__num">06</span>
+            <span>Sources &amp; notes</span>
+            <span class="eyebrow__sep" aria-hidden="true">/</span>
+            <span lang="my">အရင်းအမြစ်နှင့် မှတ်ချက်များ</span>
+          </p>
+          <div class="section-head__grid">
+            <div>
+              <h2 id="sources-title">Where this<br><em>comes from.</em></h2>
+              <p class="section-title-my" lang="my">ဤအချက်အလက်များ၏ ဇာစ်မြစ်။</p>
+            </div>
+            <div class="section-head__intro">
+              <p>A short, readable guide assembled from reference works, open overviews and the Unicode standard. It is a starting point for learning, not a substitute for a teacher or for a community's own voice.</p>
+              <p class="copy-my" lang="my">အကိုးအကားစာအုပ်များ၊ ပွင့်လင်းသော အကျဉ်းချုပ်များနှင့် ယူနီကုဒ်စံစနစ်တို့မှ စုစည်းထားသော ဖတ်ရလွယ်ကူသည့် လမ်းညွှန်တိုဖြစ်သည်။ သင်ယူမှုအတွက် အစပြုရာ ဖြစ်ပြီး ဆရာ/ဆရာမ သို့မဟုတ် ရခိုင်အသိုင်းအဝိုင်း၏ ကိုယ်တိုင်ပြောဆိုသံကို အစားထိုးနိုင်မည် မဟုတ်ပါ။</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="sources__grid">
+          <ol class="source-list">
+            <li class="source-item">
+              <span class="source-index" aria-hidden="true">01</span>
+              <div>
+                <p class="source-title">Burmese: A Comprehensive Grammar</p>
+                <p class="source-meta">Mathias Jenny &amp; San San Hnin Tun · Routledge, 2017</p>
+                <p class="source-type">Reference grammar <span lang="my">· သဒ္ဒါအညွှန်း</span></p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-index" aria-hidden="true">02</span>
+              <div>
+                <p class="source-title"><a href="http://sealang.net/sala/archives/pdf8/okell1995three.pdf" target="_blank" rel="noopener noreferrer">Three Burmese Dialects</a></p>
+                <p class="source-meta">John Okell · Papers in Southeast Asian Linguistics 13, 1995</p>
+                <p class="source-type">Dialect study <span lang="my">· ဒေသိယလေ့လာချက်</span></p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-index" aria-hidden="true">03</span>
+              <div>
+                <p class="source-title"><a href="https://www.jstor.org/stable/25207880" target="_blank" rel="noopener noreferrer">The Arakanese Dialect of the Burman Language</a></p>
+                <p class="source-meta">Bernard Houghton · Journal of the Royal Asiatic Society, 1897</p>
+                <p class="source-type">Historical study <span lang="my">· သမိုင်းဝင်လေ့လာချက်</span></p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-index" aria-hidden="true">04</span>
+              <div>
+                <p class="source-title"><a href="https://en.wikipedia.org/wiki/Burmese_alphabet" target="_blank" rel="noopener noreferrer">Burmese alphabet</a> &amp; <a href="https://en.wikipedia.org/wiki/Rakhine_language" target="_blank" rel="noopener noreferrer">Rakhine language</a></p>
+                <p class="source-meta">Wikipedia · open overviews supporting the tables and examples</p>
+                <p class="source-type">Open overview <span lang="my">· ပွင့်လင်းအကျဉ်းချုပ်</span></p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-index" aria-hidden="true">05</span>
+              <div>
+                <p class="source-title"><a href="https://www.unicode.org/charts/PDF/U1000.pdf" target="_blank" rel="noopener noreferrer">Myanmar (Unicode block) U+1000–U+109F</a></p>
+                <p class="source-meta">Unicode Consortium · encoding chart</p>
+                <p class="source-type">Unicode standard <span lang="my">· ယူနီကုဒ်စံ</span></p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-index" aria-hidden="true">06</span>
+              <div>
+                <p class="source-title"><a href="https://www.bbc.co.uk/burmese/programmes/2011/04/110401_alinkar_paleban_18.shtml" target="_blank" rel="noopener noreferrer" lang="my">ရခိုင်စကားနဲ့ ဗမာစကား</a></p>
+                <p class="source-meta">BBC Burmese · 1 April 2011</p>
+                <p class="source-type">Lexical comparison <span lang="my">· ဝေါဟာရနှိုင်းယှဉ်ချက်</span></p>
+              </div>
+            </li>
+            <li class="source-item">
+              <span class="source-index" aria-hidden="true">07</span>
+              <div>
+                <p class="source-title"><a href="https://software.sil.org/padauk/" target="_blank" rel="noopener noreferrer">Padauk typeface</a></p>
+                <p class="source-meta">SIL International · bundled under the SIL Open Font License 1.1</p>
+                <p class="source-type">Typeface <span lang="my">· ဖောင့်</span></p>
+              </div>
+            </li>
+          </ol>
+
+          <aside class="accuracy-card paper-card" aria-labelledby="accuracy-title">
+            <p class="mini-label">A note on accuracy <span lang="my">· တိကျမှုနှင့်ပတ်သက်၍</span></p>
+            <h3 id="accuracy-title">Reading a living language</h3>
+            <p class="accuracy-card__my" lang="my">အသက်ရှင်နေသော ဘာသာစကားကို ဖတ်ရှုခြင်း</p>
+            <p>Romanisation and IPA in this guide are practical aids, not a single official system. Pronunciation varies by region, register and speaker. Letter tables describe modern standard Burmese unless a row says otherwise. Rakhine examples are illustrative, not a complete description of any one local dialect.</p>
+            <p class="copy-my" lang="my">ဤလမ်းညွှန်ရှိ ရောမအက္ခရာနှင့် IPA များသည် ဖတ်ရှုရလွယ်ကူစေရန် အထောက်အကူများဖြစ်ပြီး တရားဝင်စနစ်တစ်ခုတည်း မဟုတ်ပါ။ အသံထွက်များသည် ဒေသ၊ စကားပြောအဆင့်နှင့် ပြောသူအလိုက် ကွဲပြားနိုင်သည်။ အထူးမှတ်ချက်မရှိလျှင် ဗျည်းဇယားများသည် ယနေ့စံမြန်မာစကားကို ဖော်ပြသည်။ ရခိုင်ဥပမာများသည် နမူနာသဘောသာဖြစ်ပြီး ဒေသတစ်ခုခု၏ ဒေသိယစကားကို အပြည့်အစုံ ဖော်ပြခြင်းမဟုတ်ပါ။</p>
+            <p class="source-credit">All sources were consulted in December 2026. <span lang="my">အရင်းအမြစ်အားလုံးကို ၂၀၂၆ ခုနှစ် ဒီဇင်ဘာလတွင် ကြည့်ရှုခဲ့သည်။</span></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer theme-night">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="#top" aria-label="LCEP — back to top / အပေါ်သို့">
+          <span class="brand__mark" aria-hidden="true"><span lang="my">မ</span></span>
+          <span class="brand__copy">
+            <span class="brand__name">LCEP</span>
+            <span class="brand__tagline">Myanmar script &amp; Rakhine <span lang="my">· မြန်မာအက္ခရာနှင့် ရခိုင်</span></span>
+          </span>
+        </a>
+        <p>An interactive, bilingual introduction to Myanmar's script and to Rakhine, a close relative that shares its letters.</p>
+        <p class="copy-my" lang="my">မြန်မာအက္ခရာနှင့် ထိုအက္ခရာများကို မျှဝေအသုံးပြုသော နီးစပ်သည့် ရခိုင်ဘာသာစကားအကြောင်း အပြန်အလှန် လေ့လာနိုင်သော နှစ်ဘာသာလမ်းညွှန်။</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation / အောက်ခြေလမ်းညွှန်">
+        <p class="footer-heading">Explore <span lang="my">· လေ့လာရန်</span></p>
+        <ul>
+          <li><a href="#basics">The script <span lang="my">· အက္ခရာ</span></a></li>
+          <li><a href="#letters">Character table <span lang="my">· အက္ခရာဇယား</span></a></li>
+          <li><a href="#build">Syllable lab <span lang="my">· စာလုံးတည်ဆောက်ခန်း</span></a></li>
+          <li><a href="#rakhine">Rakhine &amp; Burmese <span lang="my">· ရခိုင်နှင့် မြန်မာ</span></a></li>
+          <li><a href="#practice">Practice <span lang="my">· လေ့ကျင့်ခန်း</span></a></li>
+          <li><a href="#sources">Sources <span lang="my">· အရင်းအမြစ်</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-note">
+        <p class="footer-heading">A note on this project <span lang="my">· ပရောဂျက်အကြောင်း</span></p>
+        <p>Static, private and free of tracking or ads. Built with plain HTML, CSS, JavaScript and Python data tools—no build step is needed to open the page.</p>
+        <p class="copy-my" lang="my">ကြော်ငြာနှင့် ခြေရာခံခြင်းမရှိသော static ဝဘ်ဆိုက်ဖြစ်သည်။ HTML, CSS, JavaScript နှင့် Python ဒေတာကိရိယာများဖြင့် တည်ဆောက်ထားပြီး စာမျက်နှာဖွင့်ရန် build အဆင့်မလိုပါ။</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 LCEP. Educational project. <span lang="my">ပညာရေးဆိုင်ရာ ပရောဂျက်။</span></p>
+      <p>English + <span lang="my">မြန်မာ</span> — both languages are part of the lesson.</p>
+      <a class="back-to-top" href="#top">Back to top <span lang="my">· အပေါ်သို့</span> <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/script-data.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/explorer.js" defer></script>
+  <script src="js/lab.js" defer></script>
+  <script src="js/rakhine.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local tooling
+.vscode/
+.idea/
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db

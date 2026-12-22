@@ -1,0 +1,103 @@
+{
+  "soundSwitch": {
+    "words": [
+      {
+        "id": "blue",
+        "glyph": "ပြာ",
+        "en": "blue",
+        "my": "အပြာ",
+        "standard": {"roman": "pya", "ipa": "/pjà/"},
+        "rakhine": {"roman": "pra", "ipa": "/pɹà/"},
+        "note_en": "The medial ◌ြ is /j/ in standard Burmese and /r/ in Rakhine.",
+        "note_my": "'◌ြ' ကို စံမြန်မာစကားတွင် /j/ ဟုလည်းကောင်း ရခိုင်စကားတွင် /r/ ဟုလည်းကောင်း ဖတ်သည်။"
+      },
+      {
+        "id": "blood",
+        "glyph": "သွေး",
+        "en": "blood",
+        "my": "သွေး",
+        "standard": {"roman": "thway", "ipa": "/θwé/"},
+        "rakhine": {"roman": "thwi", "ipa": "/θwí/"},
+        "note_en": "The written vowel ေ is /e/ in this standard reading and /i/ in Rakhine.",
+        "note_my": "ဤစံဖတ်ပုံတွင် 'ေ' သည် /e/ ဖြစ်ပြီး ရခိုင်ဖတ်ပုံတွင် /i/ ဖြစ်သည်။"
+      },
+      {
+        "id": "snake",
+        "glyph": "မြွေ",
+        "en": "snake",
+        "my": "မြွေ",
+        "standard": {"roman": "mway", "ipa": "/mwè/"},
+        "rakhine": {"roman": "mrwe", "ipa": "/mɹwèɪɴ/"},
+        "note_en": "မြွ is pronounced mw- in standard Burmese and mr- in Rakhine.",
+        "note_my": "'မြွ' ကို စံမြန်မာစကားတွင် 'mw-' ဟုလည်းကောင်း ရခိုင်စကားတွင် 'mr-' ဟုလည်းကောင်း ဖတ်သည်။"
+      },
+      {
+        "id": "red",
+        "glyph": "နီ",
+        "en": "red",
+        "my": "အနီရောင်",
+        "standard": {"roman": "ni", "ipa": "/nì/"},
+        "rakhine": {"roman": "nein", "ipa": "/nèɪɴ/"},
+        "note_en": "A nasal initial changes this rhyme to /eɪɴ/ in Rakhine.",
+        "note_my": "နှာသံဗျည်းဖြင့် စတင်သောကြောင့် ရခိုင်စကားတွင် ဤအသံတွဲသည် /eɪɴ/ ဖြစ်လာသည်။"
+      },
+      {
+        "id": "salary",
+        "glyph": "လခ",
+        "en": "salary",
+        "my": "လစာ",
+        "standard": {"roman": "laga", "ipa": "/la̰ɡa̰/"},
+        "rakhine": {"roman": "lakha", "ipa": "/ləkʰa̰/"},
+        "note_en": "The first vowel weakens and the consonant shifts to kh in Rakhine.",
+        "note_my": "ရခိုင်စကားတွင် ပထမသရ ပျော့သွားပြီး ဗျည်းသည် 'kh' သို့ ပြောင်းလဲသည်။"
+      }
+    ]
+  },
+  "lexical": [
+    {
+      "id": "go",
+      "en": "go",
+      "meaning_my": "သွားသည်",
+      "standard": "သွား",
+      "rakhine": "လား",
+      "note_en": "Rakhine keeps an older form that standard Burmese once used.",
+      "note_my": "စံမြန်မာစကားတွင် တစ်ချိန်က သုံးခဲ့သော ရှေးပုံစံကို ရခိုင်စကားက ထိန်းသိမ်းထားသည်။"
+    },
+    {
+      "id": "hospital",
+      "en": "hospital",
+      "meaning_my": "ဆေးရုံ",
+      "standard": "ဆေးရုံ",
+      "rakhine": "သိပ်လှိုင်",
+      "note_en": "The Rakhine term comes from English 'sick lines'.",
+      "note_my": "ရခိုင်စကားလုံးသည် အင်္ဂလိပ် 'sick lines' မှ ဆင်းသက်သည်။"
+    },
+    {
+      "id": "afternoon",
+      "en": "afternoon",
+      "meaning_my": "မွန်းလွဲချိန်",
+      "standard": "ညနေ",
+      "rakhine": "ညစ",
+      "note_en": "A different everyday word.",
+      "note_my": "နေ့စဉ်သုံး စကားလုံး ကွဲပြားသည်။"
+    },
+    {
+      "id": "blanket",
+      "en": "blanket",
+      "meaning_my": "စောင်",
+      "standard": "စောင်",
+      "rakhine": "ပုဆိုး",
+      "note_en": "In standard Burmese, ပုဆိုး is a men's longyi.",
+      "note_my": "စံမြန်မာစကားတွင် 'ပုဆိုး' သည် အမျိုးသားဝတ် လုံခြည်တစ်မျိုးဖြစ်သည်။"
+    },
+    {
+      "id": "dark",
+      "en": "dark",
+      "meaning_my": "မှောင်",
+      "standard": "မှောင်",
+      "rakhine": "မိုက်",
+      "note_en": "Both varieties also use မှောင်မိုက် for 'pitch dark'.",
+      "note_my": "နှစ်မျိုးလုံးတွင် 'မှောင်မိုက်' ကို 'အလွန်မှောင်' အဓိပ္ပာယ်ဖြင့် သုံးသည်။"
+    }
+  ]
+}

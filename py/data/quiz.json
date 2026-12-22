@@ -1,0 +1,240 @@
+{
+  "round_size": 5,
+  "groups": [
+    {"id": "consonants", "label_en": "Consonants", "label_my": "ဗျည်းများ"},
+    {"id": "vowels", "label_en": "Vowels", "label_my": "သရများ"},
+    {"id": "signs", "label_en": "Signs", "label_my": "သင်္ကေတများ"},
+    {"id": "numerals", "label_en": "Numerals", "label_my": "ဂဏန်းများ"},
+    {"id": "rakhine", "label_en": "Rakhine", "label_my": "ရခိုင်"}
+  ],
+  "questions": [
+    {
+      "id": "q-c-ka",
+      "group": "consonants",
+      "prompt_en": "Which letter is pronounced /k/, as in “sky”?",
+      "prompt_my": "“sky” ရှိ k ကဲ့သို့ /k/ အသံထွက်သော စာလုံးကို ရွေးပါ။",
+      "options": [
+        {"glyph": "က"},
+        {"glyph": "ခ"},
+        {"glyph": "ဂ"},
+        {"glyph": "င"}
+      ],
+      "answer": 0,
+      "explain_en": "က (ka) is an unaspirated k: a k sound with no strong puff of air.",
+      "explain_my": "“က” (ka) သည် လေထုတ်မပါသော k အသံဖြစ်သည်။"
+    },
+    {
+      "id": "q-c-nga",
+      "group": "consonants",
+      "prompt_en": "Which letter sounds like “ng” in “sing”?",
+      "prompt_my": "“sing” ရှိ ng ကဲ့သို့ အသံထွက်သော စာလုံးကို ရွေးပါ။",
+      "options": [
+        {"glyph": "င"},
+        {"glyph": "မ"},
+        {"glyph": "န"},
+        {"glyph": "ဝ"}
+      ],
+      "answer": 0,
+      "explain_en": "င is nga, the /ŋ/ sound at the end of the English word “sing”.",
+      "explain_my": "“င” သည် “sing” အဆုံးရှိ /ŋ/ အသံဖြစ်သည်။"
+    },
+    {
+      "id": "q-c-thin",
+      "group": "consonants",
+      "prompt_en": "Which letter has the “th” sound of “thin”?",
+      "prompt_my": "“thin” ရှိ th အသံရှိသော စာလုံးကို ရွေးပါ။",
+      "options": [
+        {"glyph": "သ"},
+        {"glyph": "ထ"},
+        {"glyph": "စ"},
+        {"glyph": "ဆ"}
+      ],
+      "answer": 0,
+      "explain_en": "သ is /θ/, the “th” of thin. ထ is /tʰ/, an aspirated t.",
+      "explain_my": "“သ” သည် “thin” ရှိ th (/θ/) ဖြစ်သည်။ “ထ” သည် လေထုတ်သံပါသော t (/tʰ/) ဖြစ်သည်။"
+    },
+    {
+      "id": "q-c-hsa",
+      "group": "consonants",
+      "prompt_en": "What sound does this letter make?",
+      "prompt_my": "ဤအက္ခရာသည် မည်သည့်အသံ ထွက်သနည်း။",
+      "prompt_glyph": "ဆ",
+      "options": [
+        {"text_en": "s with a puff of air (hs)", "text_my": "လေထုတ်သံပါသော s (hs)"},
+        {"text_en": "s as in see", "text_my": "“see” ရှိ s ကဲ့သို့"},
+        {"text_en": "z as in zoo", "text_my": "“zoo” ရှိ z ကဲ့သို့"},
+        {"text_en": "ch as in chair", "text_my": "“chair” ရှိ ch ကဲ့သို့"}
+      ],
+      "answer": 0,
+      "explain_en": "ဆ is hsa, an aspirated s. It is different from စ, the plain s.",
+      "explain_my": "“ဆ” သည် လေထုတ်သံပါသော s (hsa) ဖြစ်သည်။ သာမန် s ဖြစ်သော “စ” နှင့် မတူပါ။"
+    },
+    {
+      "id": "q-c-same",
+      "group": "consonants",
+      "prompt_en": "Which pair has the same sound in modern standard Burmese?",
+      "prompt_my": "ယနေ့ စံမြန်မာစကားတွင် အသံတူသော အတွဲကို ရွေးပါ။",
+      "options": [
+        {"glyph": "ဂ / ဃ"},
+        {"glyph": "က / ခ"},
+        {"glyph": "တ / ထ"},
+        {"glyph": "စ / ဆ"}
+      ],
+      "answer": 0,
+      "explain_en": "ဂ and ဃ are both /g/ today. ဃ mostly appears in Indic loanwords.",
+      "explain_my": "ယနေ့တွင် “ဂ” နှင့် “ဃ” နှစ်လုံးလုံး /g/ ဖြစ်သည်။ “ဃ” သည် အိန္ဒိယရင်းမြစ် စကားလုံးများတွင် အများစုပါသည်။"
+    },
+    {
+      "id": "q-v-long-i",
+      "group": "vowels",
+      "prompt_en": "Which sign makes a long /i/ vowel?",
+      "prompt_my": "ရှည်သော /i/ သရကို ဖြစ်စေသော သင်္ကေတကို ရွေးပါ။",
+      "options": [
+        {"glyph": "◌ီ"},
+        {"glyph": "◌ိ"},
+        {"glyph": "◌ု"},
+        {"glyph": "◌ေ"}
+      ],
+      "answer": 0,
+      "explain_en": "◌ီ is the long i sign. ◌ိ is the short, creaky i in isolation.",
+      "explain_my": "“◌ီ” သည် ရှည်သော i သင်္ကေတဖြစ်သည်။ “◌ိ” သည် တစ်လုံးတည်းတွင် တိုပြီး အောက်မြစ်သံဖြစ်သည်။"
+    },
+    {
+      "id": "q-v-e",
+      "group": "vowels",
+      "prompt_en": "Which sign gives the vowel /e/?",
+      "prompt_my": "/e/ သရကို ပေးသော သင်္ကေတကို ရွေးပါ။",
+      "options": [
+        {"glyph": "◌ေ"},
+        {"glyph": "◌ိ"},
+        {"glyph": "◌ု"},
+        {"glyph": "◌ဲ"}
+      ],
+      "answer": 0,
+      "explain_en": "◌ေ is /e/. ◌ဲ is a short /ɛ/ sound, not the same vowel.",
+      "explain_my": "“◌ေ” သည် /e/ ဖြစ်သည်။ “◌ဲ” သည် တိုသော /ɛ/ အသံဖြစ်ပြီး သရမတူပါ။"
+    },
+    {
+      "id": "q-v-independent",
+      "group": "vowels",
+      "prompt_en": "Which of these is an independent vowel?",
+      "prompt_my": "ဤအထဲမှ လွတ်လပ်သရသည် မည်သည့်အက္ခရာနည်း။",
+      "options": [
+        {"glyph": "ဧ"},
+        {"glyph": "က"},
+        {"glyph": "မ"},
+        {"glyph": "သ"}
+      ],
+      "answer": 0,
+      "explain_en": "ဧ stands on its own and is used mainly in Indic loanwords. The other options are consonants.",
+      "explain_my": "“ဧ” သည် ဗျည်းမပါဘဲ သရအဖြစ် ကိုယ်တိုင်ရပ်တည်ပြီး အိန္ဒိယရင်းမြစ် စကားလုံးများတွင် အဓိကသုံးသည်။ ကျန်ရွေးချယ်စရာများသည် ဗျည်းများဖြစ်သည်။"
+    },
+    {
+      "id": "q-s-creaky",
+      "group": "signs",
+      "prompt_en": "Which sign marks a creaky tone?",
+      "prompt_my": "အောက်မြစ်သံကို ဖော်ပြသော သင်္ကေတကို ရွေးပါ။",
+      "options": [
+        {"glyph": "◌့"},
+        {"glyph": "◌း"},
+        {"glyph": "◌်"},
+        {"glyph": "◌ံ"}
+      ],
+      "answer": 0,
+      "explain_en": "◌့ is the creaky-tone mark. ◌း marks a high tone.",
+      "explain_my": "“◌့” သည် အောက်မြစ်သံ သင်္ကေတဖြစ်သည်။ “◌း” သည် မြင့်သံကို ဖော်ပြသည်။"
+    },
+    {
+      "id": "q-s-high",
+      "group": "signs",
+      "prompt_en": "Which sign adds a high tone?",
+      "prompt_my": "မြင့်သံကို ဖြည့်ပေးသော သင်္ကေတကို ရွေးပါ။",
+      "options": [
+        {"glyph": "◌း"},
+        {"glyph": "◌့"},
+        {"glyph": "◌်"},
+        {"glyph": "◌ံ"}
+      ],
+      "answer": 0,
+      "explain_en": "◌း is the high-tone mark: ကား is read ká, with a high tone.",
+      "explain_my": "“◌း” သည် မြင့်သံ သင်္ကေတဖြစ်သည်။ ဥပမာ “ကား” ကို မြင့်သံဖြင့် ká ဟု ဖတ်သည်။"
+    },
+    {
+      "id": "q-s-medial",
+      "group": "signs",
+      "prompt_en": "What does this sign add to a consonant?",
+      "prompt_my": "ဤသင်္ကေတသည် ဗျည်းတစ်လုံးထံ မည်သည့်အသံ ပေါင်းထည့်သနည်း။",
+      "prompt_glyph": "◌ျ",
+      "options": [
+        {"text_en": "a y (/j/) sound", "text_my": "y (/j/) အသံ"},
+        {"text_en": "a w (/w/) sound", "text_my": "w (/w/) အသံ"},
+        {"text_en": "a final n sound", "text_my": "အဆုံးသတ် n အသံ"},
+        {"text_en": "a high tone", "text_my": "မြင့်သံ"}
+      ],
+      "answer": 0,
+      "explain_en": "◌ျ is ya pin. It adds a y-like glide; with က it makes ကျ, pronounced /tɕ/.",
+      "explain_my": "“◌ျ” သည် ယပင့်ဖြစ်သည်။ y ကဲ့သို့ အသံတွဲကို ပေါင်းထည့်သည်။ “က” နှင့်တွဲလျှင် “ကျ” ဖြစ်ပြီး /tɕ/ ဟု ဖတ်သည်။"
+    },
+    {
+      "id": "q-n-7",
+      "group": "numerals",
+      "prompt_en": "Which numeral means 7?",
+      "prompt_my": "၇ ကို ကိုယ်စားပြုသော ဂဏန်းကို ရွေးပါ။",
+      "options": [
+        {"glyph": "၇"},
+        {"glyph": "၉"},
+        {"glyph": "၆"},
+        {"glyph": "၈"}
+      ],
+      "answer": 0,
+      "explain_en": "၇ is seven, ခုနစ် (khun nit).",
+      "explain_my": "“၇” သည် ခုနစ် (khun nit) ဖြစ်သည်။"
+    },
+    {
+      "id": "q-n-4",
+      "group": "numerals",
+      "prompt_en": "What number is this?",
+      "prompt_my": "ဤဂဏန်းသည် မည်သည့်ဂဏန်းနည်း။",
+      "prompt_glyph": "၄",
+      "options": [
+        {"text_en": "4", "text_my": "၄"},
+        {"text_en": "7", "text_my": "၇"},
+        {"text_en": "3", "text_my": "၃"},
+        {"text_en": "5", "text_my": "၅"}
+      ],
+      "answer": 0,
+      "explain_en": "၄ is four, လေး (lay).",
+      "explain_my": "“၄” သည် လေး (lay) ဖြစ်သည်။"
+    },
+    {
+      "id": "q-r-feature",
+      "group": "rakhine",
+      "prompt_en": "Which feature is associated with Rakhine?",
+      "prompt_my": "အောက်ပါတို့အနက် ရခိုင်စကားနှင့် ဆက်စပ်သော လက္ခဏာကို ရွေးပါ။",
+      "options": [
+        {"text_en": "Keeping an r-like sound for ရ", "text_my": "“ရ” အတွက် “ရ” နှင့်ဆင်သောအသံကို ထိန်းသိမ်းထားခြင်း"},
+        {"text_en": "Using a separate Latin alphabet", "text_my": "သီးခြား လက်တင်အက္ခရာ အသုံးပြုခြင်း"},
+        {"text_en": "Having no tones", "text_my": "အသံနိမ့်မြင့် လုံးဝမရှိခြင်း"},
+        {"text_en": "Writing from right to left", "text_my": "ညာမှ ဘယ်သို့ ရေးသားခြင်း"}
+      ],
+      "answer": 0,
+      "explain_en": "Rakhine commonly keeps an r-like /ɹ/ sound in words where standard Burmese uses y.",
+      "explain_my": "စံမြန်မာစကားတွင် y အသံဖြစ်သွားသော နေရာများစွာတွင် ရခိုင်စကားက “ရ” နှင့်ဆင်သော /ɹ/ အသံကို မကြာခဏ ထိန်းသိမ်းထားသည်။"
+    },
+    {
+      "id": "q-r-go",
+      "group": "rakhine",
+      "prompt_en": "Which word is the Rakhine equivalent of သွား (go)?",
+      "prompt_my": "“သွား” (go) ၏ ရခိုင်စကားအသုံးအနှုန်းသည် မည်သည့်စာလုံးနည်း။",
+      "options": [
+        {"glyph": "လား"},
+        {"glyph": "ညနေ"},
+        {"glyph": "ပုဆိုး"},
+        {"glyph": "ဆေးရုံ"}
+      ],
+      "answer": 0,
+      "explain_en": "Rakhine uses လား for “go”; standard Burmese uses သွား.",
+      "explain_my": "ရခိုင်စကားတွင် “သွား” အတွက် “လား” ကို သုံးသည်။ စံမြန်မာစကားတွင် “သွား” ကို သုံးသည်။"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "bases": [
+    {"glyph": "က", "name_roman": "ka", "onset_roman": "k", "onset_ipa": "k"},
+    {"glyph": "ခ", "name_roman": "kha", "onset_roman": "kh", "onset_ipa": "kʰ"},
+    {"glyph": "စ", "name_roman": "sa", "onset_roman": "s", "onset_ipa": "s"},
+    {"glyph": "တ", "name_roman": "ta", "onset_roman": "t", "onset_ipa": "t"},
+    {"glyph": "န", "name_roman": "na", "onset_roman": "n", "onset_ipa": "n"},
+    {"glyph": "ပ", "name_roman": "pa", "onset_roman": "p", "onset_ipa": "p"},
+    {"glyph": "မ", "name_roman": "ma", "onset_roman": "m", "onset_ipa": "m"},
+    {"glyph": "ယ", "name_roman": "ya", "onset_roman": "y", "onset_ipa": "j"},
+    {"glyph": "လ", "name_roman": "la", "onset_roman": "l", "onset_ipa": "l"},
+    {"glyph": "ဝ", "name_roman": "wa", "onset_roman": "w", "onset_ipa": "w"},
+    {"glyph": "အ", "name_roman": "a", "onset_roman": "", "onset_ipa": "ʔ"}
+  ],
+  "patterns": [
+    {
+      "id": "inherent",
+      "suffix": "",
+      "label_en": "inherent a",
+      "label_my": "မူလသရ",
+      "rhyme_roman": "a̰",
+      "rhyme_ipa": "a̰",
+      "signs_en": "no sign",
+      "signs_my": "သင်္ကေတမရှိ",
+      "parts": []
+    },
+    {
+      "id": "aa-low",
+      "suffix": "ာ",
+      "label_en": "aa · low",
+      "label_my": "အာ · နိမ့်",
+      "rhyme_roman": "à",
+      "rhyme_ipa": "à",
+      "signs_en": "aa",
+      "signs_my": "အာ",
+      "parts": [
+        {"glyph": "◌ာ", "role": "vowel", "label_en": "vowel sign aa", "label_my": "အာ သရသင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "aa-high",
+      "suffix": "ား",
+      "label_en": "aa · high",
+      "label_my": "အား · မြင့်",
+      "rhyme_roman": "á",
+      "rhyme_ipa": "á",
+      "signs_en": "aa + high",
+      "signs_my": "အာ + မြင့်",
+      "parts": [
+        {"glyph": "◌ာ", "role": "vowel", "label_en": "vowel sign aa", "label_my": "အာ သရသင်္ကေတ"},
+        {"glyph": "◌း", "role": "tone", "label_en": "high-tone mark", "label_my": "မြင့်သံ သင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "e-low",
+      "suffix": "ေ",
+      "label_en": "e · low",
+      "label_my": "အေ · နိမ့်",
+      "rhyme_roman": "è",
+      "rhyme_ipa": "è",
+      "signs_en": "e",
+      "signs_my": "အေ",
+      "parts": [
+        {"glyph": "◌ေ", "role": "vowel", "label_en": "vowel sign e", "label_my": "အေ သရသင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "e-high",
+      "suffix": "ေး",
+      "label_en": "e · high",
+      "label_my": "အေး · မြင့်",
+      "rhyme_roman": "é",
+      "rhyme_ipa": "é",
+      "signs_en": "e + high",
+      "signs_my": "အေ + မြင့်",
+      "parts": [
+        {"glyph": "◌ေ", "role": "vowel", "label_en": "vowel sign e", "label_my": "အေ သရသင်္ကေတ"},
+        {"glyph": "◌း", "role": "tone", "label_en": "high-tone mark", "label_my": "မြင့်သံ သင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "short-e-high",
+      "suffix": "ဲ",
+      "label_en": "short e · high",
+      "label_my": "အဲ · မြင့်",
+      "rhyme_roman": "ɛ́",
+      "rhyme_ipa": "ɛ́",
+      "signs_en": "short e",
+      "signs_my": "အဲ",
+      "parts": [
+        {"glyph": "◌ဲ", "role": "vowel", "label_en": "vowel sign short e", "label_my": "အဲ သရသင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "short-e-creaky",
+      "suffix": "ဲ့",
+      "label_en": "short e · creaky",
+      "label_my": "အဲ့ · အောက်မြစ်",
+      "rhyme_roman": "ɛ̰",
+      "rhyme_ipa": "ɛ̰",
+      "signs_en": "short e + creaky",
+      "signs_my": "အဲ + အောက်မြစ်",
+      "parts": [
+        {"glyph": "◌ဲ", "role": "vowel", "label_en": "vowel sign short e", "label_my": "အဲ သရသင်္ကေတ"},
+        {"glyph": "◌့", "role": "tone", "label_en": "creaky-tone mark", "label_my": "အောက်မြစ်သံ သင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "i-creaky",
+      "suffix": "ိ",
+      "label_en": "i · creaky",
+      "label_my": "အိ · အောက်မြစ်",
+      "rhyme_roman": "ḭ",
+      "rhyme_ipa": "ḭ",
+      "signs_en": "i",
+      "signs_my": "အိ",
+      "parts": [
+        {"glyph": "◌ိ", "role": "vowel", "label_en": "vowel sign i", "label_my": "အိ သရသင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "i-high",
+      "suffix": "ီး",
+      "label_en": "i · high",
+      "label_my": "အီး · မြင့်",
+      "rhyme_roman": "í",
+      "rhyme_ipa": "í",
+      "signs_en": "long i + high",
+      "signs_my": "အီ + မြင့်",
+      "parts": [
+        {"glyph": "◌ီ", "role": "vowel", "label_en": "vowel sign long i", "label_my": "အီ သရသင်္ကေတ"},
+        {"glyph": "◌း", "role": "tone", "label_en": "high-tone mark", "label_my": "မြင့်သံ သင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "u-creaky",
+      "suffix": "ု",
+      "label_en": "u · creaky",
+      "label_my": "အု · အောက်မြစ်",
+      "rhyme_roman": "ṵ",
+      "rhyme_ipa": "ṵ",
+      "signs_en": "u",
+      "signs_my": "အု",
+      "parts": [
+        {"glyph": "◌ု", "role": "vowel", "label_en": "vowel sign u", "label_my": "အု သရသင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "u-high",
+      "suffix": "ူး",
+      "label_en": "u · high",
+      "label_my": "အူး · မြင့်",
+      "rhyme_roman": "ú",
+      "rhyme_ipa": "ú",
+      "signs_en": "long u + high",
+      "signs_my": "အူ + မြင့်",
+      "parts": [
+        {"glyph": "◌ူ", "role": "vowel", "label_en": "vowel sign long u", "label_my": "အူ သရသင်္ကေတ"},
+        {"glyph": "◌း", "role": "tone", "label_en": "high-tone mark", "label_my": "မြင့်သံ သင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "o-low",
+      "suffix": "ို",
+      "label_en": "o · low",
+      "label_my": "အို · နိမ့်",
+      "rhyme_roman": "ò",
+      "rhyme_ipa": "ò",
+      "signs_en": "i + u",
+      "signs_my": "အိ + အု",
+      "parts": [
+        {"glyph": "◌ိ", "role": "vowel", "label_en": "vowel sign i", "label_my": "အိ သရသင်္ကေတ"},
+        {"glyph": "◌ု", "role": "vowel", "label_en": "vowel sign u", "label_my": "အု သရသင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "o-high",
+      "suffix": "ိုး",
+      "label_en": "o · high",
+      "label_my": "အိုး · မြင့်",
+      "rhyme_roman": "ó",
+      "rhyme_ipa": "ó",
+      "signs_en": "i + u + high",
+      "signs_my": "အိ + အု + မြင့်",
+      "parts": [
+        {"glyph": "◌ိ", "role": "vowel", "label_en": "vowel sign i", "label_my": "အိ သရသင်္ကေတ"},
+        {"glyph": "◌ု", "role": "vowel", "label_en": "vowel sign u", "label_my": "အု သရသင်္ကေတ"},
+        {"glyph": "◌း", "role": "tone", "label_en": "high-tone mark", "label_my": "မြင့်သံ သင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "aw-low",
+      "suffix": "ော်",
+      "label_en": "aw · low",
+      "label_my": "အော် · နိမ့်",
+      "rhyme_roman": "ɔ̀",
+      "rhyme_ipa": "ɔ̀",
+      "signs_en": "e + aa + asat",
+      "signs_my": "အေ + အာ + အသတ်",
+      "parts": [
+        {"glyph": "◌ေ", "role": "vowel", "label_en": "vowel sign e", "label_my": "အေ သရသင်္ကေတ"},
+        {"glyph": "◌ာ", "role": "vowel", "label_en": "vowel sign aa", "label_my": "အာ သရသင်္ကေတ"},
+        {"glyph": "◌်", "role": "tone", "label_en": "asat (low-tone marker)", "label_my": "အသတ် (နိမ့်သံ သင်္ကေတ)"}
+      ]
+    },
+    {
+      "id": "aw-high",
+      "suffix": "ော",
+      "label_en": "aw · high",
+      "label_my": "အော · မြင့်",
+      "rhyme_roman": "ɔ́",
+      "rhyme_ipa": "ɔ́",
+      "signs_en": "e + aa",
+      "signs_my": "အေ + အာ",
+      "parts": [
+        {"glyph": "◌ေ", "role": "vowel", "label_en": "vowel sign e", "label_my": "အေ သရသင်္ကေတ"},
+        {"glyph": "◌ာ", "role": "vowel", "label_en": "vowel sign aa", "label_my": "အာ သရသင်္ကေတ"}
+      ]
+    },
+    {
+      "id": "aw-creaky",
+      "suffix": "ော့",
+      "label_en": "aw · creaky",
+      "label_my": "အော့ · အောက်မြစ်",
+      "rhyme_roman": "ɔ̰",
+      "rhyme_ipa": "ɔ̰",
+      "signs_en": "e + aa + creaky",
+      "signs_my": "အေ + အာ + အောက်မြစ်",
+      "parts": [
+        {"glyph": "◌ေ", "role": "vowel", "label_en": "vowel sign e", "label_my": "အေ သရသင်္ကေတ"},
+        {"glyph": "◌ာ", "role": "vowel", "label_en": "vowel sign aa", "label_my": "အာ သရသင်္ကေတ"},
+        {"glyph": "◌့", "role": "tone", "label_en": "creaky-tone mark", "label_my": "အောက်မြစ်သံ သင်္ကေတ"}
+      ]
+    }
+  ],
+  "defaults": {"base": "က", "pattern": "aa-high"}
+}
